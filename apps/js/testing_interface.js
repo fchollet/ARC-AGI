@@ -238,6 +238,7 @@ function fillTestInput(inputGrid) {
     jqInputGrid = $('#evaluation_input');
     fillJqGridWithData(jqInputGrid, inputGrid);
     fitCellsToContainer(jqInputGrid, inputGrid.height, inputGrid.width, 400, 400);
+    initializeSelectable();
 }
 
 function copyToOutput() {
