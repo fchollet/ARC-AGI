@@ -223,6 +223,10 @@ function submitSolution() {
     }
     for (var i = 0; i < reference_output.length; i++){
         ref_row = reference_output[i];
+        if (ref_row.length != submitted_output[i].length) {
+            errorMsg('Wrong solution.');
+            return
+        }
         for (var j = 0; j < ref_row.length; j++){
             if (ref_row[j] != submitted_output[i][j]) {
                 errorMsg('Wrong solution.');
